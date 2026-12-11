@@ -20,11 +20,11 @@ const Footer = () => {
         <h3>Contact</h3>
         <div className="footer_right_info">
           <LocalPhone />
-          <p>+917061723425</p>
+          <p>+918340632257</p>
         </div>
         <div className="footer_right_info">
           <Email />
-          <p>rrajhans04@gmail.com</p>
+          <p>morninggolem@gmail.com</p>
         </div>
         <img src="/assets/payment.png" alt="payment" />
       </div>
